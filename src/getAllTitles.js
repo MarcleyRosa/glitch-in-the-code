@@ -11,8 +11,6 @@ const getAllTitles = (movies) => {
   }
 };
 
-getAllTitles(movies);
-
 module.exports = {
   getAllTitles,
 };
