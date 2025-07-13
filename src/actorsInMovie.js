@@ -9,5 +9,3 @@ const actorsInMovie = (titulo) => {
 module.exports = {
   actorsInMovie,
 };
-
-console.log(actorsInMovie(movies));
